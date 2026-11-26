@@ -1,39 +1,20 @@
-# 🛒 FutureCart AI — Dynamic Pricing & Personalization Engine
+# FutureCart AI
 
-<div align="center">
+An e-commerce prototype that connects pricing and recommendation models to a FastAPI backend and React storefront. The analytics dashboard exposes pricing, engagement and sales signals for inspection.
 
-![FutureCart Banner](https://img.shields.io/badge/FutureCart-AI--Powered-6366f1?style=for-the-badge&logo=future)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-009688?style=for-the-badge&logo=fastapi)
-![React](https://img.shields.io/badge/React-18+-61DAFB?style=for-the-badge&logo=react)
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+**Stack:** Python, FastAPI, scikit-learn, React, WebSockets
 
-**A high-fidelity Intelligent E-Commerce Platform featuring Dynamic AI Pricing, Real-time Personalization, and Professional Analytics.**
-
-[Explore Features](#🚀-features) • [Installation](#📦-installation) • [Architecture](#🏗️-architecture) • [Default Credentials](#🔑-default-credentials)
-
-</div>
-
----
-
-## 🌟 Overview
-
-**FutureCart AI** is a cutting-edge demonstration of modern FinTech and E-Commerce capabilities. It goes beyond simple "shopping" by integrating machine learning models directly into the pricing and discovery engine. The platform dynamically adjusts prices based on demand, user segment, and competitor data, while delivering a personalized catalog experience through sophisticated recommendation algorithms.
-
-### 🎥 High-Fidelity UI/UX
-Designed with a **premium "Glassmorphic" aesthetic**, the interface provides a professional, high-end experience that feels alive through subtle micro-animations and real-time state synchronization via WebSockets.
-
----
+**Start here:** [Local setup](#-installation--setup) · [Repository layout](#-project-structure)
 
 ## 🚀 Key Features
 
 ### 💎 Intelligent Pricing (ML-Powered)
-- **Gradient Boosting Regressor**: Real-time price optimization based on demand scores, stock levels, and time-of-day.
+- **Gradient Boosting Regressor**: Price estimation based on demand scores, stock levels, and time-of-day.
 - **Competitor Benchmarking**: Automatic price anchoring against live competitor market data.
 - **Fairness-Aware Logic**: Built-in guardrails to ensure pricing transparency and segment fairness.
 
 ### 🎯 Proactive Personalization
-- **Matrix Factorization (SVD)**: Collaborative filtering for hyper-personalized product recommendations.
+- **Matrix Factorization (SVD)**: Collaborative filtering for product recommendations.
 - **Intent Classification**: Random Forest model that predicts user purchase intent (Browsing vs. Research vs. High Intent) from session behavior.
 - **Real-time Event Streaming**: Every interaction feeds back into the ML engine for immediate adaptation.
 
@@ -50,7 +31,6 @@ Designed with a **premium "Glassmorphic" aesthetic**, the interface provides a p
 - **FastAPI**: High-performance Python web framework for the core API.
 - **Uvicorn**: Lightning-fast ASGI server implementation.
 - **Scikit-Learn**: Powering the Pricing, Recommendation, and Intent models.
-- **JWT & Passlib**: Secure, stateless authentication and salted password hashing.
 
 ### Frontend Experience
 - **React 18**: Modern component-based UI architecture.
@@ -106,14 +86,9 @@ python main.py
 
 ---
 
-## 🔑 Default Credentials
+## Local demo access
 
-| Role | Email | Password |
-|------|-------|----------|
-| **Admin** | `admin@futurecart.ai` | `admin123` |
-| **Demo User** | `demo@futurecart.ai` | `demo123` |
-
----
+Use a dedicated local environment and configure test accounts for that environment. Keep credentials out of source control.
 
 ## 📁 Project Structure
 
